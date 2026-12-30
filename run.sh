@@ -38,7 +38,7 @@ xcrun simctl io "$id" recordVideo --codec h264 --force "$out/film.mov" & film=$!
 sleep 3
 for try in 1 2 3; do
   say "test, try $try"
-  TEST_RUNNER_OUT="$shots" xcodebuild test-without-building -project IPhone.xcodeproj -scheme IPhone -destination "id=$id" -derivedDataPath build -parallel-testing-enabled NO -test-timeouts-enabled YES -maximum-test-execution-time-allowance 1500 > "$out/test$try.txt" 2>&1
+  TEST_RUNNER_OUT="$shots" xcodebuild test-without-building -project IPhone.xcodeproj -scheme IPhone -destination "id=$id" -derivedDataPath build -parallel-testing-enabled NO -test-timeouts-enabled YES -default-test-execution-time-allowance 1500 -maximum-test-execution-time-allowance 1500 > "$out/test$try.txt" 2>&1
   passed=$?
   say "xcodebuild ended with $passed"
   # tried again only when the test never got going
