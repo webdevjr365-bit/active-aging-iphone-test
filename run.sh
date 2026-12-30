@@ -34,6 +34,8 @@ xcrun simctl openurl "$id" "$site/" && say "asked Safari for the site"
 for s in 10 20 40 60; do sleep $((s / 2)); snap "00-safari-$s"; done
 settle 3
 
+# what the iPhone's own browser says about its pages and its drawing
+xcrun simctl spawn "$id" log stream --style compact --predicate 'subsystem == "com.apple.WebKit" AND (eventMessage CONTAINS[c] "GPUProcess" OR eventMessage CONTAINS[c] "GraphicsContextGL" OR eventMessage CONTAINS[c] "WebGL" OR eventMessage CONTAINS[c] "context lost" OR eventMessage CONTAINS[c] "terminat" OR eventMessage CONTAINS[c] "crash" OR eventMessage CONTAINS[c] "responsive")' > "$out/webkit.txt" 2>&1 & notes=$!
 xcrun simctl io "$id" recordVideo --codec h264 --force "$out/film.mov" & film=$!
 sleep 3
 for try in 1 2 3; do
@@ -46,6 +48,7 @@ for try in 1 2 3; do
   settle 3
 done
 kill -INT $film; wait $film
+kill $notes; [ "$(wc -c < "$out/webkit.txt")" -gt 8000000 ] && tail -c 8000000 "$out/webkit.txt" > "$out/w" && mv "$out/w" "$out/webkit.txt"
 mkdir -p "$out/crashes"; cp ~/Library/Logs/DiagnosticReports/*.ips "$out/crashes/" 2>/dev/null
 cat "$shots/steps.txt"
 exit $passed

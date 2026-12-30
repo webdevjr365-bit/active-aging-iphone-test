@@ -74,17 +74,28 @@ final class IPhoneTest: XCTestCase {
     XCTAssertGreaterThan(share, 0.03, "The picture is stuck: \(pages)")
   }
 
-  // The words are off again only when the app has started afresh, which it does
+  // Waits for one of these in the app, and turns the words on whenever they're
+  // off. They go off again only when the app has started afresh, which it does
   // by itself when the iPhone takes its drawing board away.
-  func wake() {
-    if find(["Enable accessibility"], in: web, wait: 0.5) != nil {
-      say("THE APP OPENED AGAIN BY ITSELF")
-      tap(["Enable accessibility"], in: web, wait: 2)
-      rest(3)
-    }
-    if find(["The screen stopped*"], in: web, wait: 0.2) != nil {
-      say("THE APP ASKS TO BE OPENED AGAIN")
-    }
+  func ready(_ names: [String], wait: TimeInterval) -> Bool {
+    let end = Date().addingTimeInterval(wait)
+    var turnedOn = 0
+    repeat {
+      if find(names, in: web, wait: 0.1) != nil { return true }
+      if find(["Enable accessibility"], in: web, wait: 0.1) != nil {
+        tap(["Enable accessibility"], in: web, wait: 1)
+        turnedOn += 1
+        if turnedOn > 1 { say("THE APP OPENED AGAIN BY ITSELF") }
+        rest(2)
+      }
+      if find(["The screen stopped*"], in: web, wait: 0.1) != nil {
+        say("THE APP ASKS TO BE OPENED AGAIN")
+        tap(["Open again"], in: web, wait: 1)
+        rest(5)
+      }
+    } while Date() < end
+    say("NOT FOUND: \(names.joined(separator: " or "))")
+    return false
   }
 
   // The first thing on the screen with one of these names, in this order. A
@@ -191,20 +202,24 @@ final class IPhoneTest: XCTestCase {
     say("opened from the icon")
     rest(1)
     keep("app-opening", home)
-    let up = find(["Try demo", "Enable accessibility"], in: web, wait: 60)
-    say(up == nil ? "NOT FOUND: the welcome page in the app" : "the app is up")
-    rest(2)
-    keep("app-welcome", web)
-    tap(["Enable accessibility"], in: web, wait: 2)
-    rest(2)
-    var last = keep("app-welcome-words", web)
+    let up = ready(["Try demo"], wait: 240)
+    say(up ? "the app is up" : "NOT FOUND: the welcome page in the app")
+    XCTAssertTrue(up, "The app didn't open from the icon")
+    rest(4)
+    var last = keep("app-welcome", web)
 
     // 4. round the demo, which never asks for a name on the way in
     tap(["Try demo"], in: web)
     var asked = false
     var open = false
-    let end = Date().addingTimeInterval(90)
+    var end = Date().addingTimeInterval(90)
     while !open && Date() < end {
+      if find(["Enable accessibility"], in: web, wait: 0.1) != nil {
+        say("THE APP OPENED AGAIN BY ITSELF, on the way into the demo")
+        _ = ready(["Try demo", "Home, tab*", "What should we call you?"], wait: 200)
+        if find(["Try demo"], in: web, wait: 0.1) != nil { tap(["Try demo"], in: web) }
+        end = Date().addingTimeInterval(90)
+      }
       if !asked && find(["What should we call you?"], in: web, wait: 0.1) != nil {
         asked = true
         keep("asked-for-a-name", web)
@@ -215,7 +230,6 @@ final class IPhoneTest: XCTestCase {
     XCTAssertTrue(open, "The demo didn't open")
     XCTAssertFalse(asked, "The demo asked for a name")
     rest(4)
-    wake()
     let demo = keep("demo-home", web)
     mustDiffer(last, demo, "welcome to demo")
     last = demo
@@ -225,11 +239,11 @@ final class IPhoneTest: XCTestCase {
     rest(3)
     keep("demo-glass", web)
     for name in ["Week", "Family", "Me"] {
-      wake()
-      tap(["\(name), tab*", name], in: web)
+      let there = ready(["\(name), tab*"], wait: 90) && tap(["\(name), tab*"], in: web)
+      XCTAssertTrue(there, "No way to \(name)")
       rest(3)
       let page = keep("demo-\(name.lowercased())", web)
-      mustDiffer(last, page, "to \(name)")
+      if there { mustDiffer(last, page, "to \(name)") }
       last = page
     }
     tap(["Home, tab*", "Home"], in: web)
@@ -248,11 +262,7 @@ final class IPhoneTest: XCTestCase {
       rest(2)
     }
     tap(["Active Aging"], in: home)
-    if find(["Enable accessibility", "Week, tab*"], in: web, wait: 60) == nil {
-      say("NOT FOUND: the app, opened again")
-    }
-    tap(["Enable accessibility"], in: web, wait: 2)
-    let on = find(["Week, tab*"], in: web, wait: 30) != nil
+    let on = ready(["Week, tab*"], wait: 240)
     say(on ? "still in the demo after closing it" : "NOT FOUND: the demo, after closing it")
     rest(3)
     keep("opened-again", web)
