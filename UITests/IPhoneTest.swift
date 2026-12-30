@@ -101,10 +101,11 @@ final class IPhoneTest: XCTestCase {
     keep("install-page", safari)
 
     // 3. Add to Home Screen
+    // (the three dots beside the address)
     if find(["Share", "ShareButton"], in: safari, wait: 2) == nil {
-      tap(["PageMenu", "Page Menu", "MoreButton", "More", "PageFormatMenuButton"], in: safari)
-      rest(1.5)
-      keep("page-menu", safari)
+      tap(["MoreMenuButton", "More"], in: safari)
+      rest(2)
+      keep("dots-menu", safari)
     }
     tap(["Share", "ShareButton", "Share*"], in: safari)
     rest(3)
