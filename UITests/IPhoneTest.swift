@@ -62,14 +62,32 @@ final class IPhoneTest: XCTestCase {
 
   // Two different pages share little: a quarter of the picture or more is new.
   // A picture that's stuck is the same one again, whatever the words say.
-  func mustDiffer(_ one: [UInt8], _ other: [UInt8], _ pages: String) {
-    guard !one.isEmpty, one.count == other.count else {
-      say("NOT FOUND: two pictures to compare, \(pages)")
-      return
-    }
+  func share(_ one: [UInt8], _ other: [UInt8]) -> Double {
+    guard !one.isEmpty, one.count == other.count else { return 0 }
     var new = 0
     for i in 0..<one.count where abs(Int(one[i]) - Int(other[i])) > 12 { new += 1 }
-    let share = Double(new) / Double(one.count)
+    return Double(new) / Double(one.count)
+  }
+
+  // Waits until the picture is a new one and has stopped moving. A busy Mac
+  // draws a page several seconds after the tap.
+  func drawn(after last: [UInt8]) {
+    let from = Date()
+    var before = small(XCUIScreen.main.screenshot())
+    while Date().timeIntervalSince(from) < 45 {
+      Thread.sleep(forTimeInterval: 1.5)
+      let now = small(XCUIScreen.main.screenshot())
+      if share(last, now) > 0.03 && share(before, now) < 0.005 {
+        say(String(format: "drawn after %.0f s", Date().timeIntervalSince(from)))
+        return
+      }
+      before = now
+    }
+    say("NOT DRAWN after 45 s")
+  }
+
+  func mustDiffer(_ one: [UInt8], _ other: [UInt8], _ pages: String) {
+    let share = self.share(one, other)
     say(String(format: "%.0f%% of the picture is new, %@", share * 100, pages))
     XCTAssertGreaterThan(share, 0.03, "The picture is stuck: \(pages)")
   }
@@ -229,19 +247,19 @@ final class IPhoneTest: XCTestCase {
     say(open ? "the demo is open" : "NOT FOUND: the demo")
     XCTAssertTrue(open, "The demo didn't open")
     XCTAssertFalse(asked, "The demo asked for a name")
-    rest(4)
+    drawn(after: last)
     let demo = keep("demo-home", web)
     mustDiffer(last, demo, "welcome to demo")
     last = demo
     web.swipeUp()
     rest(2)
     tap(["Add 1 glass of water*", "1 glass*"], in: web)
-    rest(3)
-    keep("demo-glass", web)
+    XCTAssertNil(find(["Another size"], in: web, wait: 4), "Adding a glass opened the Water page")
+    last = keep("demo-glass", web)
     for name in ["Week", "Family", "Me"] {
       let there = waitFor(["\(name), tab*"], wait: 90) && tap(["\(name), tab*"], in: web)
       XCTAssertTrue(there, "No way to \(name)")
-      rest(3)
+      drawn(after: last)
       let page = keep("demo-\(name.lowercased())", web)
       if there { mustDiffer(last, page, "to \(name)") }
       last = page
