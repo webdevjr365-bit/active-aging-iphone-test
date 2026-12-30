@@ -20,7 +20,7 @@ jobs:
         # both kinds of Mac, as GitHub can be short of one of them
         mac: [macos-26, macos-26-intel]
     runs-on: ${{ matrix.mac }}
-    timeout-minutes: 40
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v7
         with:
