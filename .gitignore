@@ -1,0 +1,4 @@
+out/
+build/
+IPhone.xcodeproj/
+__pycache__/

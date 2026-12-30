@@ -1,0 +1,29 @@
+name: iPhone test
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: iphone
+  cancel-in-progress: true
+
+jobs:
+  iphone:
+    runs-on: macos-26
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Use the app on an iPhone
+        run: bash run.sh
+      - name: Keep the pictures and the film
+        if: always()
+        env:
+          TOKEN: ${{ github.token }}
+        run: bash keep.sh
