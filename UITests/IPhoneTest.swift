@@ -77,7 +77,7 @@ final class IPhoneTest: XCTestCase {
   // Waits for one of these in the app, and turns the words on whenever they're
   // off. They go off again only when the app has started afresh, which it does
   // by itself when the iPhone takes its drawing board away.
-  func ready(_ names: [String], wait: TimeInterval) -> Bool {
+  func waitFor(_ names: [String], wait: TimeInterval) -> Bool {
     let end = Date().addingTimeInterval(wait)
     var turnedOn = 0
     repeat {
@@ -202,7 +202,7 @@ final class IPhoneTest: XCTestCase {
     say("opened from the icon")
     rest(1)
     keep("app-opening", home)
-    let up = ready(["Try demo"], wait: 240)
+    let up = waitFor(["Try demo"], wait: 240)
     say(up ? "the app is up" : "NOT FOUND: the welcome page in the app")
     XCTAssertTrue(up, "The app didn't open from the icon")
     rest(4)
@@ -216,7 +216,7 @@ final class IPhoneTest: XCTestCase {
     while !open && Date() < end {
       if find(["Enable accessibility"], in: web, wait: 0.1) != nil {
         say("THE APP OPENED AGAIN BY ITSELF, on the way into the demo")
-        _ = ready(["Try demo", "Home, tab*", "What should we call you?"], wait: 200)
+        _ = waitFor(["Try demo", "Home, tab*", "What should we call you?"], wait: 200)
         if find(["Try demo"], in: web, wait: 0.1) != nil { tap(["Try demo"], in: web) }
         end = Date().addingTimeInterval(90)
       }
@@ -239,7 +239,7 @@ final class IPhoneTest: XCTestCase {
     rest(3)
     keep("demo-glass", web)
     for name in ["Week", "Family", "Me"] {
-      let there = ready(["\(name), tab*"], wait: 90) && tap(["\(name), tab*"], in: web)
+      let there = waitFor(["\(name), tab*"], wait: 90) && tap(["\(name), tab*"], in: web)
       XCTAssertTrue(there, "No way to \(name)")
       rest(3)
       let page = keep("demo-\(name.lowercased())", web)
@@ -262,7 +262,7 @@ final class IPhoneTest: XCTestCase {
       rest(2)
     }
     tap(["Active Aging"], in: home)
-    let on = ready(["Week, tab*"], wait: 240)
+    let on = waitFor(["Week, tab*"], wait: 240)
     say(on ? "still in the demo after closing it" : "NOT FOUND: the demo, after closing it")
     rest(3)
     keep("opened-again", web)
