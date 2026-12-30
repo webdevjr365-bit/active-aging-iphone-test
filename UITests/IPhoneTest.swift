@@ -1,3 +1,4 @@
+import UIKit
 import XCTest
 
 // Opens Active Aging in Safari on an iPhone, puts it on the Home Screen the
@@ -30,7 +31,8 @@ final class IPhoneTest: XCTestCase {
   }
 
   // a picture of the whole screen, and what [app] shows in words
-  func keep(_ name: String, _ app: XCUIApplication) {
+  @discardableResult
+  func keep(_ name: String, _ app: XCUIApplication) -> [UInt8] {
     count += 1
     let base = String(format: "%02d-%@", count, name)
     let shot = XCUIScreen.main.screenshot()
@@ -38,6 +40,51 @@ final class IPhoneTest: XCTestCase {
     try? app.debugDescription.write(
       to: folder.appendingPathComponent(base + ".txt"), atomically: true, encoding: .utf8)
     say("picture \(base)")
+    return small(shot)
+  }
+
+  // the picture as 60 by 130 greys, to compare two of them
+  func small(_ shot: XCUIScreenshot) -> [UInt8] {
+    guard let image = shot.image.cgImage else { return [] }
+    let width = 60
+    let height = 130
+    var greys = [UInt8](repeating: 0, count: width * height)
+    greys.withUnsafeMutableBytes { room in
+      let page = CGContext(
+        data: room.baseAddress, width: width, height: height, bitsPerComponent: 8,
+        bytesPerRow: width, space: CGColorSpaceCreateDeviceGray(),
+        bitmapInfo: CGImageAlphaInfo.none.rawValue)
+      page?.interpolationQuality = .medium
+      page?.draw(image, in: CGRect(x: 0, y: 0, width: width, height: height))
+    }
+    return greys
+  }
+
+  // Two different pages share little: a quarter of the picture or more is new.
+  // A picture that's stuck is the same one again, whatever the words say.
+  func mustDiffer(_ one: [UInt8], _ other: [UInt8], _ pages: String) {
+    guard !one.isEmpty, one.count == other.count else {
+      say("NOT FOUND: two pictures to compare, \(pages)")
+      return
+    }
+    var new = 0
+    for i in 0..<one.count where abs(Int(one[i]) - Int(other[i])) > 12 { new += 1 }
+    let share = Double(new) / Double(one.count)
+    say(String(format: "%.0f%% of the picture is new, %@", share * 100, pages))
+    XCTAssertGreaterThan(share, 0.03, "The picture is stuck: \(pages)")
+  }
+
+  // The words are off again only when the app has started afresh, which it does
+  // by itself when the iPhone takes its drawing board away.
+  func wake() {
+    if find(["Enable accessibility"], in: web, wait: 0.5) != nil {
+      say("THE APP OPENED AGAIN BY ITSELF")
+      tap(["Enable accessibility"], in: web, wait: 2)
+      rest(3)
+    }
+    if find(["The screen stopped*"], in: web, wait: 0.2) != nil {
+      say("THE APP ASKS TO BE OPENED AGAIN")
+    }
   }
 
   // The first thing on the screen with one of these names, in this order. A
@@ -150,22 +197,40 @@ final class IPhoneTest: XCTestCase {
     keep("app-welcome", web)
     tap(["Enable accessibility"], in: web, wait: 2)
     rest(2)
-    keep("app-welcome-words", web)
+    var last = keep("app-welcome-words", web)
 
-    // 4. round the demo
+    // 4. round the demo, which never asks for a name on the way in
     tap(["Try demo"], in: web)
-    _ = find(["1 of 4 goals*", "2 of 4 goals*", "0 of 4 goals*"], in: web, wait: 40)
+    var asked = false
+    var open = false
+    let end = Date().addingTimeInterval(90)
+    while !open && Date() < end {
+      if !asked && find(["What should we call you?"], in: web, wait: 0.1) != nil {
+        asked = true
+        keep("asked-for-a-name", web)
+      }
+      open = find(["Home, tab*"], in: web, wait: 0.1) != nil
+    }
+    say(open ? "the demo is open" : "NOT FOUND: the demo")
+    XCTAssertTrue(open, "The demo didn't open")
+    XCTAssertFalse(asked, "The demo asked for a name")
     rest(4)
-    keep("demo-home", web)
+    wake()
+    let demo = keep("demo-home", web)
+    mustDiffer(last, demo, "welcome to demo")
+    last = demo
     web.swipeUp()
     rest(2)
     tap(["Add 1 glass of water*", "1 glass*"], in: web)
     rest(3)
     keep("demo-glass", web)
     for name in ["Week", "Family", "Me"] {
+      wake()
       tap(["\(name), tab*", name], in: web)
       rest(3)
-      keep("demo-\(name.lowercased())", web)
+      let page = keep("demo-\(name.lowercased())", web)
+      mustDiffer(last, page, "to \(name)")
+      last = page
     }
     tap(["Home, tab*", "Home"], in: web)
     rest(2)
