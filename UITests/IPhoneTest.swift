@@ -95,39 +95,37 @@ final class IPhoneTest: XCTestCase {
     rest(2)
     keep("welcome-words", safari)
 
-    // 2. our own steps
-    tap(["Install the app", "iPhone"], in: safari)
+    // 2. Add to Home Screen, from the three dots beside the address. Each
+    // picture waits until the iPhone has drawn everything.
+    tap(["MoreMenuButton", "More"], in: safari)
+    _ = find(["Share", "ShareButton"], in: safari, wait: 20)
     rest(3)
-    keep("install-page", safari)
-
-    // 3. Add to Home Screen
-    // (the three dots beside the address)
-    if find(["Share", "ShareButton"], in: safari, wait: 2) == nil {
-      tap(["MoreMenuButton", "More"], in: safari)
-      rest(2)
-      keep("dots-menu", safari)
-    }
+    keep("dots-menu", safari)
     tap(["Share", "ShareButton", "Share*"], in: safari)
-    rest(3)
+    if find(["View More", "Add to Home Screen"], in: safari, wait: 30) == nil {
+      say("NOT FOUND: the share sheet")
+    }
+    rest(8)
     keep("share", safari)
-    if find(["Add to Home Screen"], in: safari, wait: 3) == nil {
-      tap(["View More", "More"], in: safari, wait: 2)
-      rest(1.5)
-      if find(["Add to Home Screen"], in: safari, wait: 2) == nil {
-        safari.swipeUp()
-        rest(1.5)
-      }
+    if find(["Add to Home Screen"], in: safari, wait: 2) == nil {
+      say("Add to Home Screen is behind View More")
+      tap(["View More"], in: safari)
+      _ = find(["Add to Home Screen"], in: safari, wait: 20)
+      rest(4)
       keep("share-more", safari)
     }
     tap(["Add to Home Screen"], in: safari)
-    rest(4)
+    let toggle = safari.switches["Open as Web App"]
+    say(toggle.waitForExistence(timeout: 60)
+      ? "Open as Web App is \(toggle.value ?? "?")" : "NOT FOUND: Open as Web App")
+    rest(6)
     keep("add", safari)
-    let added = tap(["Add"], in: safari, wait: 15)
-    rest(3)
+    let added = tap(["Add"], in: safari, wait: 30)
+    rest(5)
     keep("added", home)
     XCTAssertTrue(added, "Add to Home Screen didn't finish")
 
-    // 4. from the Home Screen, the way a person opens it
+    // 3. from the Home Screen, the way a person opens it
     XCUIDevice.shared.press(.home)
     rest(2)
     keep("home-screen", home)
@@ -154,10 +152,13 @@ final class IPhoneTest: XCTestCase {
     rest(2)
     keep("app-welcome-words", web)
 
-    // 5. round the demo
+    // 4. round the demo
     tap(["Try demo"], in: web)
-    rest(8)
+    _ = find(["1 of 4 goals*", "2 of 4 goals*", "0 of 4 goals*"], in: web, wait: 40)
+    rest(4)
     keep("demo-home", web)
+    web.swipeUp()
+    rest(2)
     tap(["Add 1 glass of water*", "1 glass*"], in: web)
     rest(3)
     keep("demo-glass", web)
@@ -172,13 +173,29 @@ final class IPhoneTest: XCTestCase {
     rest(1)
     keep("demo-scrolled", web)
 
-    // 6. closed and opened again: it goes on where it was
+    // 5. closed and opened again: it goes on where it was
     web.terminate()
     rest(2)
     XCUIDevice.shared.press(.home)
-    rest(1)
+    rest(3)
+    if find(["Active Aging"], in: home, wait: 3) == nil {
+      home.swipeLeft()
+      rest(2)
+    }
     tap(["Active Aging"], in: home)
-    rest(8)
+    if find(["Enable accessibility", "Week, tab*"], in: web, wait: 60) == nil {
+      say("NOT FOUND: the app, opened again")
+    }
+    tap(["Enable accessibility"], in: web, wait: 2)
+    let on = find(["Week, tab*"], in: web, wait: 30) != nil
+    say(on ? "still in the demo after closing it" : "NOT FOUND: the demo, after closing it")
+    rest(3)
     keep("opened-again", web)
+    XCTAssertTrue(on, "The demo is gone after closing the app")
+
+    // 6. and once more in Safari, to see it start again with everything kept
+    safari.activate()
+    rest(3)
+    keep("safari-again", safari)
   }
 }

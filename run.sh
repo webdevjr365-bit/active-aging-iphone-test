@@ -17,6 +17,9 @@ settle() { # waits until the Mac isn't busy, at most $1 minutes
 xcodebuild -version | tee "$out/phone.txt"; uname -m >> "$out/phone.txt"
 id=$(xcrun simctl list devices available -j | python3 pick.py 2>>"$out/phone.txt") || { cat "$out/phone.txt"; exit 1; }
 cat "$out/phone.txt"
+# a phone in Singapore, as the app greets people by their own time
+sudo systemsetup -settimezone Asia/Singapore > /dev/null 2>&1 || sudo ln -sf /var/db/timezone/zoneinfo/Asia/Singapore /etc/localtime
+export TZ=Asia/Singapore
 xcrun simctl boot "$id"; say "starting the iPhone"
 python3 make_project.py
 xcodebuild build-for-testing -project IPhone.xcodeproj -scheme IPhone -destination "id=$id" -derivedDataPath build > "$out/build.txt" 2>&1 || { tail -40 "$out/build.txt"; exit 1; }
@@ -29,7 +32,6 @@ snap 00-started
 # the site in Safari, with nothing but Apple's own openurl
 xcrun simctl openurl "$id" "$site/" && say "asked Safari for the site"
 for s in 10 20 40 60; do sleep $((s / 2)); snap "00-safari-$s"; done
-xcrun simctl openurl "$id" "$site/#/install"; sleep 25; snap 00-install
 settle 3
 
 xcrun simctl io "$id" recordVideo --codec h264 --force "$out/film.mov" & film=$!
