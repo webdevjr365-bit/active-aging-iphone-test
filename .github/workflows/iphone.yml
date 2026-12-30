@@ -14,7 +14,12 @@ concurrency:
 
 jobs:
   iphone:
-    runs-on: macos-26
+    strategy:
+      fail-fast: false
+      matrix:
+        # both kinds of Mac, as GitHub can be short of one of them
+        mac: [macos-26, macos-26-intel]
+    runs-on: ${{ matrix.mac }}
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v7
@@ -26,4 +31,5 @@ jobs:
         if: always()
         env:
           TOKEN: ${{ github.token }}
+          BRANCH: results-${{ matrix.mac }}
         run: bash keep.sh
