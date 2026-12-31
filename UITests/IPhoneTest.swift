@@ -153,7 +153,9 @@ final class IPhoneTest: XCTestCase {
 
   func rest(_ seconds: TimeInterval) { Thread.sleep(forTimeInterval: seconds) }
 
-  func testInstallAndUse() {
+  // 1 to 3: the site in Safari, onto the Home Screen, and opened from there.
+  // The picture of the welcome page, or nil when it didn't come up.
+  func install() -> [UInt8]? {
     // 1. the site in Safari
     safari.launch()
     rest(3)
@@ -214,7 +216,7 @@ final class IPhoneTest: XCTestCase {
     }
     guard let icon = icon else {
       XCTFail("The icon isn't on the Home Screen")
-      return
+      return nil
     }
     icon.tap()
     say("opened from the icon")
@@ -224,7 +226,135 @@ final class IPhoneTest: XCTestCase {
     say(up ? "the app is up" : "NOT FOUND: the welcome page in the app")
     XCTAssertTrue(up, "The app didn't open from the icon")
     rest(4)
-    var last = keep("app-welcome", web)
+    return keep("app-welcome", web)
+  }
+
+  // The newest build on the site, or empty when it can't be read.
+  func newest() -> String {
+    var words = ""
+    let done = DispatchSemaphore(value: 0)
+    var ask = URLRequest(url: URL(string: site + "build.txt")!)
+    ask.cachePolicy = .reloadIgnoringLocalAndRemoteCacheData
+    URLSession.shared.dataTask(with: ask) { data, answer, _ in
+      if (answer as? HTTPURLResponse)?.statusCode == 200, let data = data {
+        words = String(decoding: data, as: UTF8.self).trimmingCharacters(in: .whitespacesAndNewlines)
+      }
+      done.signal()
+    }.resume()
+    _ = done.wait(timeout: .now() + 30)
+    return words.range(of: "^[0-9a-f]{40}$", options: .regularExpression) == nil ? "" : words
+  }
+
+  // Opens the app from its icon and keeps a picture as often as the iPhone can
+  // take one, to see what's on the screen before the app is.
+  func openWatching(_ name: String, seconds: TimeInterval = 9) {
+    if find(["Active Aging"], in: home, wait: 3) == nil {
+      home.swipeLeft()
+      rest(2)
+    }
+    tap(["Active Aging"], in: home)
+    let from = Date()
+    var seen: [String] = []
+    var i = 0
+    while Date().timeIntervalSince(from) < seconds {
+      let at = Date().timeIntervalSince(from)
+      let shot = XCUIScreen.main.screenshot()
+      let grey = small(shot)
+      let white = grey.filter { $0 > 250 }.count * 100 / max(grey.count, 1)
+      let black = grey.filter { $0 < 6 }.count * 100 / max(grey.count, 1)
+      seen.append(String(format: "%.1f s: %d%% white, %d%% black", at, white, black))
+      try? shot.image.jpegData(compressionQuality: 0.6)?.write(
+        to: folder.appendingPathComponent(String(format: "%@-%02d.jpg", name, i)))
+      i += 1
+    }
+    say("\(name): " + seen.joined(separator: " | "))
+  }
+
+  // what the bottom of Me says, like "Active Aging, version 4.18"
+  func version() -> String {
+    guard waitFor(["Me, tab*"], wait: 120) else { return "no Me tab" }
+    tap(["Me, tab*"], in: web)
+    rest(3)
+    for _ in 0..<14 {
+      if let line = find(["Active Aging, version*"], in: web, wait: 0.5) { return line.label }
+      web.swipeUp()
+      rest(1)
+    }
+    return "not found"
+  }
+
+  // The site changes while the app is on the Home Screen, open in the
+  // background. Then it's opened again, closed and opened, and put on the Home
+  // Screen anew, and each time this says which version it is.
+  func testNewVersion() {
+    let old = newest()
+    say("the site has \(old.prefix(7))")
+    guard install() != nil else { return }
+    tap(["Try demo"], in: web)
+    say("before: \(version())")
+    tap(["Home, tab*", "Home"], in: web)
+    rest(2)
+    XCUIDevice.shared.press(.home)
+    let left = Date()
+    say("waiting for a new version")
+    var now = old
+    while now == old || now.isEmpty {
+      if Date().timeIntervalSince(left) > 3 * 3600 {
+        say("NOTHING NEW came in 3 hours")
+        return
+      }
+      rest(20)
+      now = newest()
+    }
+    say("the site has \(now.prefix(7)) now")
+    // the older app looks for a new one only after 5 minutes away
+    let away = Date().timeIntervalSince(left)
+    if away < 330 { rest(330 - away) }
+    try? now.write(to: folder.appendingPathComponent("changed.txt"), atomically: true, encoding: .utf8)
+    rest(10)
+
+    openWatching("a-was-open", seconds: 20)
+    say("was open in the background: \(version())")
+    keep("was-open", web)
+
+    for look in ["light", "dark"] {
+      XCUIDevice.shared.appearance = look == "dark" ? .dark : .light
+      web.terminate()
+      rest(2)
+      XCUIDevice.shared.press(.home)
+      rest(3)
+      openWatching("b-closed-\(look)")
+      say("closed and opened, \(look): \(version())")
+    }
+
+    // off the Home Screen, and put there again by the new version
+    XCUIDevice.shared.appearance = .light
+    web.terminate()
+    rest(2)
+    XCUIDevice.shared.press(.home)
+    rest(2)
+    find(["Active Aging"], in: home, wait: 5)?.press(forDuration: 1.6)
+    rest(2)
+    keep("icon-menu", home)
+    tap(["Delete Bookmark", "Remove App", "Delete App"], in: home, wait: 5)
+    rest(2)
+    tap(["Delete"], in: home, wait: 5)
+    rest(3)
+    _ = install()
+    for look in ["light", "dark"] {
+      XCUIDevice.shared.appearance = look == "dark" ? .dark : .light
+      web.terminate()
+      rest(2)
+      XCUIDevice.shared.press(.home)
+      rest(3)
+      openWatching("c-added-again-\(look)")
+    }
+    _ = waitFor(["Try demo", "Home, tab*"], wait: 90)
+    keep("added-again", web)
+  }
+
+  func testInstallAndUse() {
+    guard var last = install() else { return }
 
     // 4. round the demo, which never asks for a name on the way in
     tap(["Try demo"], in: web)

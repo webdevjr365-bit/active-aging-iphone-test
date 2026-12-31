@@ -36,11 +36,12 @@ settle 3
 
 # what the iPhone's own browser says about its pages and its drawing
 xcrun simctl spawn "$id" log stream --style compact --predicate 'subsystem == "com.apple.WebKit" AND (eventMessage CONTAINS[c] "GPUProcess" OR eventMessage CONTAINS[c] "GraphicsContextGL" OR eventMessage CONTAINS[c] "WebGL" OR eventMessage CONTAINS[c] "context lost" OR eventMessage CONTAINS[c] "terminat" OR eventMessage CONTAINS[c] "crash" OR eventMessage CONTAINS[c] "responsive")' > "$out/webkit.txt" 2>&1 & notes=$!
-xcrun simctl io "$id" recordVideo --codec h264 --force "$out/film.mov" & film=$!
-sleep 3
+# the film starts when the site has changed, as the wait can be hours
+( until [ -f "$shots/changed.txt" ]; do sleep 2; done; exec xcrun simctl io "$id" recordVideo --codec h264 --force "$out/film.mov" ) & film=$!
+only=UITests/IPhoneTest/testNewVersion
 for try in 1 2 3; do
   say "test, try $try"
-  TEST_RUNNER_OUT="$shots" xcodebuild test-without-building -project IPhone.xcodeproj -scheme IPhone -destination "id=$id" -derivedDataPath build -parallel-testing-enabled NO -test-timeouts-enabled YES -default-test-execution-time-allowance 1500 -maximum-test-execution-time-allowance 1500 > "$out/test$try.txt" 2>&1
+  TEST_RUNNER_OUT="$shots" xcodebuild test-without-building -project IPhone.xcodeproj -scheme IPhone -destination "id=$id" -derivedDataPath build -parallel-testing-enabled NO -test-timeouts-enabled YES -default-test-execution-time-allowance 15000 -maximum-test-execution-time-allowance 15000 -only-testing:"$only" > "$out/test$try.txt" 2>&1
   passed=$?
   say "xcodebuild ended with $passed"
   # tried again only when the test never got going
