@@ -1,0 +1,567 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project IPhone.xcodeproj -scheme IPhone -destination id=C64CD6DE-06DF-4E9D-9CE0-084F51672E89 -derivedDataPath build -parallel-testing-enabled NO -test-timeouts-enabled YES -default-test-execution-time-allowance 15000 -maximum-test-execution-time-allowance 15000 "-only-testing:UITests/IPhoneTest/testNewVersion"
+
+2026-12-31 12:57:19.041048+0800 UITests-Runner[43697:117843] [Default] Running tests...
+Test Suite 'Selected tests' started at 2026-12-31 12:57:41.358.
+Test Suite 'UITests.xctest' started at 2026-12-31 12:57:41.359.
+Test Suite 'IPhoneTest' started at 2026-12-31 12:57:41.360.
+Test Case '-[UITests.IPhoneTest testNewVersion]' started.
+    t =     0.00s Start Test at 2026-12-31 12:57:41.363
+    t =     1.35s Set Up
+   4.3 s  the site has 17c9a2d
+
+    t =     4.29s Open com.apple.mobilesafari
+    t =     4.29s     Launch com.apple.mobilesafari
+    t =     4.30s         Terminate com.apple.mobilesafari:27740
+    t =     9.42s         Setting up automation session
+    t =    12.87s         Wait for com.apple.mobilesafari to idle
+    t =    28.42s Requesting snapshot of accessibility hierarchy for app with pid 44735
+    t =    45.68s Requesting snapshot of accessibility hierarchy for app with pid 44735
+  46.2 s  picture 01-safari
+
+    t =    46.42s Get number of matches for: Elements matching predicate 'label ==[c] "Continue" OR identifier ==[c] "Continue"'
+    t =    46.88s Get number of matches for: Elements matching predicate 'label ==[c] "Not Now" OR identifier ==[c] "Not Now"'
+    t =    47.52s Get number of matches for: Elements matching predicate 'label ==[c] "Continue" OR identifier ==[c] "Continue"'
+    t =    47.58s Get number of matches for: Elements matching predicate 'label ==[c] "Not Now" OR identifier ==[c] "Not Now"'
+    t =    48.11s Get number of matches for: Elements matching predicate 'label ==[c] "Continue" OR identifier ==[c] "Continue"'
+    t =    48.20s Get number of matches for: Elements matching predicate 'label ==[c] "Not Now" OR identifier ==[c] "Not Now"'
+  48.9 s  NOT FOUND: Continue or Not Now
+
+    t =    48.79s Open com.apple.mobilesafari with URL https://active-aging-app.pages.dev/
+    t =    48.79s     Launch com.apple.mobilesafari
+    t =    48.84s         Setting up automation session
+    t =    48.84s         Wait for com.apple.mobilesafari to idle
+  50.5 s  asked for the site
+
+    t =    53.24s Requesting snapshot of accessibility hierarchy for app with pid 44735
+    t =    57.80s Requesting snapshot of accessibility hierarchy for app with pid 44735
+  58.0 s  picture 02-opening
+
+    t =    58.00s Get number of matches for: Elements matching predicate 'label ==[c] "Try demo" OR identifier ==[c] "Try demo"'
+    t =    58.19s Get number of matches for: Elements matching predicate 'label ==[c] "Enable accessibility" OR identifier ==[c] "Enable accessibility"'
+    t =    58.25s Checking existence of `Any (Element at index 0)`
+    t =    58.31s Find the Any (Element at index 0)
+  58.5 s  the welcome page is up
+
+    t =    60.66s Requesting snapshot of accessibility hierarchy for app with pid 44735
+    t =    61.50s Requesting snapshot of accessibility hierarchy for app with pid 44735
+  61.8 s  picture 03-welcome
+
+    t =    61.76s Get number of matches for: Elements matching predicate 'label ==[c] "Enable accessibility" OR identifier ==[c] "Enable accessibility"'
+    t =    62.07s Checking existence of `Any (Element at index 0)`
+    t =    62.15s Find the Any (Element at index 0)
+    t =    62.25s Find the "Enable accessibility" Button
+    t =    62.34s Find the "Enable accessibility" Button
+  62.5 s  tap Enable accessibility
+
+    t =    62.44s Tap "Enable accessibility" Button
+    t =    62.44s     Wait for com.apple.mobilesafari to idle
+    t =    62.44s     Find the "Enable accessibility" Button
+    t =    62.53s     Check for interrupting elements affecting "Enable accessibility" Button
+    t =    62.68s     Synthesize event
+    t =    63.31s     Wait for com.apple.mobilesafari to idle
+    t =    65.89s Requesting snapshot of accessibility hierarchy for app with pid 44735
+    t =    67.31s Requesting snapshot of accessibility hierarchy for app with pid 44735
+  67.6 s  picture 04-welcome-words
+
+    t =    67.56s Get number of matches for: Elements matching predicate 'label ==[c] "MoreMenuButton" OR identifier ==[c] "MoreMenuButton"'
+    t =    67.87s Checking existence of `Any (Element at index 0)`
+    t =    67.97s Find the Any (Element at index 0)
+    t =    68.10s Find the "MoreMenuButton" Button
+    t =    68.23s Find the "MoreMenuButton" Button
+  68.4 s  tap More
+
+    t =    68.35s Tap "MoreMenuButton" Button
+    t =    68.35s     Wait for com.apple.mobilesafari to idle
+    t =    68.36s     Find the "MoreMenuButton" Button
+    t =    68.48s     Check for interrupting elements affecting "MoreMenuButton" Button
+    t =    68.59s     Synthesize event
+    t =    68.97s     Wait for com.apple.mobilesafari to idle
+    t =    70.95s Get number of matches for: Elements matching predicate 'label ==[c] "Share" OR identifier ==[c] "Share"'
+    t =    71.45s Checking existence of `Any (Element at index 0)`
+    t =    71.73s Find the Any (Element at index 0)
+    t =    75.62s Requesting snapshot of accessibility hierarchy for app with pid 44735
+    t =    77.27s Requesting snapshot of accessibility hierarchy for app with pid 44735
+  77.6 s  picture 05-dots-menu
+
+    t =    77.55s Get number of matches for: Elements matching predicate 'label ==[c] "Share" OR identifier ==[c] "Share"'
+    t =    77.74s Checking existence of `Any (Element at index 0)`
+    t =    77.84s Find the Any (Element at index 0)
+    t =    77.98s Find the "ShareButton" Button
+    t =    78.10s Find the "ShareButton" Button
+  78.3 s  tap Share
+
+    t =    78.20s Tap "ShareButton" Button
+    t =    78.20s     Wait for com.apple.mobilesafari to idle
+    t =    78.21s     Find the "ShareButton" Button
+    t =    78.31s     Check for interrupting elements affecting "ShareButton" Button
+    t =    78.40s     Synthesize event
+    t =    78.81s     Wait for com.apple.mobilesafari to idle
+    t =    83.30s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    84.13s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    85.17s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    85.48s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    86.22s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    86.31s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    86.81s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    86.91s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    87.42s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    87.50s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    87.99s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    88.08s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    88.57s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    88.66s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    89.15s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    89.24s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    89.74s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    89.84s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    90.34s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    90.45s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    90.95s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    91.06s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    91.57s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    91.69s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    92.20s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    92.29s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    92.79s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    92.88s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    93.38s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    93.46s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    93.96s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    94.05s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    94.54s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    94.63s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    95.13s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    95.22s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    95.72s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    95.81s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    96.29s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    96.39s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    96.88s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    96.98s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    97.47s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    97.56s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    98.06s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    98.16s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    98.66s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    98.77s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    99.26s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    99.36s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =    99.85s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =    99.95s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   100.46s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =   100.56s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   101.05s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =   101.15s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   101.64s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =   101.77s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   102.27s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =   102.38s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   102.89s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =   102.99s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   103.49s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =   103.58s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   104.07s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =   104.16s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   104.67s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =   104.76s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   105.25s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =   105.35s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   105.84s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =   105.94s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   106.44s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =   106.54s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   107.03s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =   107.12s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   107.62s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =   107.71s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   108.20s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =   108.28s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   108.78s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =   108.88s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   109.38s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =   109.48s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   109.97s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =   110.08s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   110.60s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =   110.69s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   111.19s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =   111.29s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   111.79s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =   111.89s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   112.38s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =   112.47s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   112.96s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =   113.05s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+ 113.6 s  NOT FOUND: the share sheet
+
+    t =   122.49s Requesting snapshot of accessibility hierarchy for app with pid 44735
+    t =   124.70s Requesting snapshot of accessibility hierarchy for app with pid 44735
+ 125.1 s  picture 06-share
+
+    t =   125.05s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   125.63s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   126.23s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   126.83s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+ 127.5 s  Add to Home Screen is behind View More
+
+    t =   127.40s Get number of matches for: Elements matching predicate 'label ==[c] "View More" OR identifier ==[c] "View More"'
+    t =   127.56s Checking existence of `Any (Element at index 0)`
+    t =   127.72s Find the Any (Element at index 0)
+    t =   127.90s Find the "cellTitleLabel" StaticText
+    t =   128.07s Find the "cellTitleLabel" StaticText
+ 128.3 s  tap View More
+
+    t =   128.24s Tap "cellTitleLabel" StaticText
+    t =   128.24s     Wait for com.apple.mobilesafari to idle
+    t =   128.24s     Find the "cellTitleLabel" StaticText
+    t =   128.41s     Check for interrupting elements affecting "cellTitleLabel" StaticText
+    t =   128.60s     Synthesize event
+    t =   128.97s     Wait for com.apple.mobilesafari to idle
+    t =   128.98s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   130.19s Checking existence of `Any (Element at index 0)`
+    t =   130.85s Find the Any (Element at index 0)
+    t =   145.20s Requesting snapshot of accessibility hierarchy for app with pid 44735
+    t =   148.20s Requesting snapshot of accessibility hierarchy for app with pid 44735
+ 148.7 s  picture 07-share-more
+
+    t =   148.71s Get number of matches for: Elements matching predicate 'label ==[c] "Add to Home Screen" OR identifier ==[c] "Add to Home Screen"'
+    t =   149.00s Checking existence of `Any (Element at index 0)`
+    t =   149.30s Find the Any (Element at index 0)
+    t =   149.60s Find the "activityImageView" Image
+    t =   149.92s Find the "activityImageView" Image
+ 150.3 s  tap Add to home screen
+
+    t =   150.16s Tap "activityImageView" Image
+    t =   150.16s     Wait for com.apple.mobilesafari to idle
+    t =   150.17s     Find the "activityImageView" Image
+    t =   150.42s     Check for interrupting elements affecting "activityImageView" Image
+    t =   150.70s     Synthesize event
+    t =   151.32s     Wait for com.apple.mobilesafari to idle
+    t =   151.86s Waiting 60.0s for "Open as Web App" Switch to exist
+    t =   152.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   152.88s         Checking existence of `"Open as Web App" Switch`
+    t =   153.20s         Capturing element debug description
+    t =   153.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   153.88s         Checking existence of `"Open as Web App" Switch`
+    t =   154.19s         Capturing element debug description
+    t =   154.89s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   154.89s         Checking existence of `"Open as Web App" Switch`
+    t =   155.20s         Capturing element debug description
+    t =   155.90s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   155.90s         Checking existence of `"Open as Web App" Switch`
+    t =   156.20s         Capturing element debug description
+    t =   156.93s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   156.93s         Checking existence of `"Open as Web App" Switch`
+    t =   157.24s         Capturing element debug description
+    t =   157.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   157.88s         Checking existence of `"Open as Web App" Switch`
+    t =   158.18s         Capturing element debug description
+    t =   158.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   158.88s         Checking existence of `"Open as Web App" Switch`
+    t =   159.20s         Capturing element debug description
+    t =   159.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   159.88s         Checking existence of `"Open as Web App" Switch`
+    t =   160.23s         Capturing element debug description
+    t =   160.86s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   160.86s         Checking existence of `"Open as Web App" Switch`
+    t =   161.20s         Capturing element debug description
+    t =   161.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   161.88s         Checking existence of `"Open as Web App" Switch`
+    t =   162.19s         Capturing element debug description
+    t =   162.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   162.88s         Checking existence of `"Open as Web App" Switch`
+    t =   163.19s         Capturing element debug description
+    t =   163.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   163.88s         Checking existence of `"Open as Web App" Switch`
+    t =   164.19s         Capturing element debug description
+    t =   164.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   164.88s         Checking existence of `"Open as Web App" Switch`
+    t =   165.21s         Capturing element debug description
+    t =   165.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   165.88s         Checking existence of `"Open as Web App" Switch`
+    t =   166.22s         Capturing element debug description
+    t =   166.95s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   166.95s         Checking existence of `"Open as Web App" Switch`
+    t =   167.24s         Capturing element debug description
+    t =   167.86s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   167.86s         Checking existence of `"Open as Web App" Switch`
+    t =   168.17s         Capturing element debug description
+    t =   168.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   168.88s         Checking existence of `"Open as Web App" Switch`
+    t =   169.20s         Capturing element debug description
+    t =   169.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   169.88s         Checking existence of `"Open as Web App" Switch`
+    t =   170.29s         Capturing element debug description
+    t =   170.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   170.88s         Checking existence of `"Open as Web App" Switch`
+    t =   171.21s         Capturing element debug description
+    t =   171.93s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   171.93s         Checking existence of `"Open as Web App" Switch`
+    t =   172.30s         Capturing element debug description
+    t =   172.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   172.88s         Checking existence of `"Open as Web App" Switch`
+    t =   173.21s         Capturing element debug description
+    t =   173.90s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   173.90s         Checking existence of `"Open as Web App" Switch`
+    t =   174.21s         Capturing element debug description
+    t =   174.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   174.88s         Checking existence of `"Open as Web App" Switch`
+    t =   175.18s         Capturing element debug description
+    t =   175.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   175.88s         Checking existence of `"Open as Web App" Switch`
+    t =   176.23s         Capturing element debug description
+    t =   176.93s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   176.93s         Checking existence of `"Open as Web App" Switch`
+    t =   177.26s         Capturing element debug description
+    t =   177.86s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   177.86s         Checking existence of `"Open as Web App" Switch`
+    t =   178.16s         Capturing element debug description
+    t =   178.87s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   178.87s         Checking existence of `"Open as Web App" Switch`
+    t =   179.18s         Capturing element debug description
+    t =   179.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   179.88s         Checking existence of `"Open as Web App" Switch`
+    t =   180.18s         Capturing element debug description
+    t =   180.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   180.88s         Checking existence of `"Open as Web App" Switch`
+    t =   181.20s         Capturing element debug description
+    t =   181.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   181.88s         Checking existence of `"Open as Web App" Switch`
+    t =   182.21s         Capturing element debug description
+    t =   182.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   182.88s         Checking existence of `"Open as Web App" Switch`
+    t =   183.21s         Capturing element debug description
+    t =   183.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   183.88s         Checking existence of `"Open as Web App" Switch`
+    t =   184.24s         Capturing element debug description
+    t =   184.87s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   184.87s         Checking existence of `"Open as Web App" Switch`
+    t =   185.18s         Capturing element debug description
+    t =   185.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   185.88s         Checking existence of `"Open as Web App" Switch`
+    t =   186.18s         Capturing element debug description
+    t =   186.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   186.88s         Checking existence of `"Open as Web App" Switch`
+    t =   187.19s         Capturing element debug description
+    t =   187.90s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   187.90s         Checking existence of `"Open as Web App" Switch`
+    t =   188.23s         Capturing element debug description
+    t =   188.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   188.88s         Checking existence of `"Open as Web App" Switch`
+    t =   189.20s         Capturing element debug description
+    t =   189.95s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   189.95s         Checking existence of `"Open as Web App" Switch`
+    t =   190.29s         Capturing element debug description
+    t =   190.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   190.88s         Checking existence of `"Open as Web App" Switch`
+    t =   191.29s         Capturing element debug description
+    t =   191.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   191.88s         Checking existence of `"Open as Web App" Switch`
+    t =   192.19s         Capturing element debug description
+    t =   192.90s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   192.90s         Checking existence of `"Open as Web App" Switch`
+    t =   193.24s         Capturing element debug description
+    t =   193.95s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   193.95s         Checking existence of `"Open as Web App" Switch`
+    t =   194.39s         Capturing element debug description
+    t =   194.90s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   194.90s         Checking existence of `"Open as Web App" Switch`
+    t =   195.37s         Capturing element debug description
+    t =   195.86s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   195.86s         Checking existence of `"Open as Web App" Switch`
+    t =   196.21s         Capturing element debug description
+    t =   196.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   196.88s         Checking existence of `"Open as Web App" Switch`
+    t =   197.21s         Capturing element debug description
+    t =   197.93s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   197.93s         Checking existence of `"Open as Web App" Switch`
+    t =   198.31s         Capturing element debug description
+    t =   198.91s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   198.92s         Checking existence of `"Open as Web App" Switch`
+    t =   199.31s         Capturing element debug description
+    t =   199.90s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   199.90s         Checking existence of `"Open as Web App" Switch`
+    t =   200.20s         Capturing element debug description
+    t =   200.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   200.88s         Checking existence of `"Open as Web App" Switch`
+    t =   201.20s         Capturing element debug description
+    t =   201.90s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   201.90s         Checking existence of `"Open as Web App" Switch`
+    t =   202.22s         Capturing element debug description
+    t =   202.90s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   202.90s         Checking existence of `"Open as Web App" Switch`
+    t =   203.20s         Capturing element debug description
+    t =   203.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   203.88s         Checking existence of `"Open as Web App" Switch`
+    t =   204.25s         Capturing element debug description
+    t =   204.86s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   204.86s         Checking existence of `"Open as Web App" Switch`
+    t =   205.25s         Capturing element debug description
+    t =   205.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   205.88s         Checking existence of `"Open as Web App" Switch`
+    t =   206.19s         Capturing element debug description
+    t =   206.92s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   206.92s         Checking existence of `"Open as Web App" Switch`
+    t =   207.34s         Capturing element debug description
+    t =   207.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   207.88s         Checking existence of `"Open as Web App" Switch`
+    t =   208.22s         Capturing element debug description
+    t =   208.90s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   208.90s         Checking existence of `"Open as Web App" Switch`
+    t =   209.21s         Capturing element debug description
+    t =   209.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   209.88s         Checking existence of `"Open as Web App" Switch`
+    t =   210.23s         Capturing element debug description
+    t =   210.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   210.88s         Checking existence of `"Open as Web App" Switch`
+    t =   211.18s         Capturing element debug description
+    t =   211.86s     Checking `Expect predicate `existsNoRetry == 1` for object "Open as Web App" Switch`
+    t =   211.86s         Checking existence of `"Open as Web App" Switch`
+    t =   212.13s         Capturing element debug description
+    t =   212.13s     Checking existence of `"Open as Web App" Switch`
+    t =   212.45s Collecting debug information to assist test failure triage
+    t =   212.45s     Requesting snapshot of accessibility hierarchy for app with pid 44735
+ 213.1 s  NOT FOUND: Open as Web App
+
+    t =   221.28s Requesting snapshot of accessibility hierarchy for app with pid 44735
+    t =   224.82s Requesting snapshot of accessibility hierarchy for app with pid 44735
+ 225.4 s  picture 08-add
+
+    t =   225.37s Get number of matches for: Elements matching predicate 'label ==[c] "Add" OR identifier ==[c] "Add"'
+    t =   225.67s Checking existence of `Any (Element at index 0)`
+    t =   225.97s Find the Any (Element at index 0)
+    t =   226.33s Find the "Add" Button
+    t =   226.63s Find the "Add" Button
+ 227.0 s  tap Add
+
+    t =   226.94s Tap "Add" Button
+    t =   226.94s     Wait for com.apple.mobilesafari to idle
+    t =   226.95s     Find the "Add" Button
+    t =   227.27s     Check for interrupting elements affecting "Add" Button
+    t =   227.54s     Synthesize event
+    t =   228.00s     Wait for com.apple.mobilesafari to idle
+    t =   236.02s Requesting snapshot of accessibility hierarchy for app with pid 7621
+    t =   237.22s Requesting snapshot of accessibility hierarchy for app with pid 7621
+ 297.5 s  picture 09-added
+
+    t =   297.49s Pressing Home button
+    t =   305.61s Requesting snapshot of accessibility hierarchy for app with pid 7621
+    t =   306.93s Requesting snapshot of accessibility hierarchy for app with pid 7621
+ 307.2 s  picture 10-home-screen
+
+    t =   307.11s Get number of matches for: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   307.12s     Requesting snapshot of accessibility hierarchy for app with pid 7621
+    t =   307.23s     Find: Descendants matching type Any
+    t =   307.23s     Find: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   307.65s Get number of matches for: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   307.65s     Requesting snapshot of accessibility hierarchy for app with pid 7621
+    t =   307.74s     Find: Descendants matching type Any
+    t =   307.74s     Find: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   308.16s Get number of matches for: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   308.16s     Requesting snapshot of accessibility hierarchy for app with pid 7621
+    t =   308.25s     Find: Descendants matching type Any
+    t =   308.26s     Find: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   308.67s Get number of matches for: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   308.67s     Requesting snapshot of accessibility hierarchy for app with pid 7621
+    t =   308.76s     Find: Descendants matching type Any
+    t =   308.77s     Find: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   309.19s Get number of matches for: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   309.19s     Requesting snapshot of accessibility hierarchy for app with pid 7621
+    t =   309.28s     Find: Descendants matching type Any
+    t =   309.28s     Find: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   309.69s Get number of matches for: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   309.70s     Requesting snapshot of accessibility hierarchy for app with pid 7621
+    t =   309.79s     Find: Descendants matching type Any
+    t =   309.79s     Find: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   310.20s Get number of matches for: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   310.21s     Requesting snapshot of accessibility hierarchy for app with pid 7621
+    t =   310.29s     Find: Descendants matching type Any
+    t =   310.29s     Find: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   310.71s Get number of matches for: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   310.71s     Requesting snapshot of accessibility hierarchy for app with pid 7621
+    t =   310.80s     Find: Descendants matching type Any
+    t =   310.80s     Find: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   311.21s Get number of matches for: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   311.21s     Requesting snapshot of accessibility hierarchy for app with pid 7621
+    t =   311.30s     Find: Descendants matching type Any
+    t =   311.30s     Find: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   311.72s Get number of matches for: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   311.72s     Requesting snapshot of accessibility hierarchy for app with pid 7621
+    t =   311.94s     Find: Descendants matching type Any
+    t =   311.94s     Find: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   312.36s Swipe left Application 'com.apple.springboard'
+    t =   312.36s     Wait for com.apple.springboard to idle
+    t =   312.38s     Find the Application 'com.apple.springboard'
+    t =   312.38s         Requesting snapshot of accessibility hierarchy for app with pid 7621
+    t =   312.48s     Check for interrupting elements affecting " " Application
+    t =   312.49s         Wait for com.apple.mobilesafari to idle
+    t =   312.78s     Synthesize event
+    t =   318.24s     Wait for com.apple.springboard to idle
+    t =   320.23s Requesting snapshot of accessibility hierarchy for app with pid 7621
+    t =   321.55s Requesting snapshot of accessibility hierarchy for app with pid 7621
+ 321.8 s  picture 11-home-screen-2
+
+    t =   321.91s Get number of matches for: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   321.91s     Requesting snapshot of accessibility hierarchy for app with pid 7621
+    t =   322.00s     Find: Descendants matching type Any
+    t =   322.01s     Find: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   322.42s Get number of matches for: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   322.42s     Requesting snapshot of accessibility hierarchy for app with pid 7621
+    t =   322.51s     Find: Descendants matching type Any
+    t =   322.51s     Find: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   322.93s Get number of matches for: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   322.93s     Requesting snapshot of accessibility hierarchy for app with pid 7621
+    t =   323.01s     Find: Descendants matching type Any
+    t =   323.02s     Find: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   323.43s Get number of matches for: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   323.43s     Requesting snapshot of accessibility hierarchy for app with pid 7621
+    t =   323.54s     Find: Descendants matching type Any
+    t =   323.55s     Find: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   323.96s Get number of matches for: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   323.96s     Requesting snapshot of accessibility hierarchy for app with pid 7621
+    t =   324.06s     Find: Descendants matching type Any
+    t =   324.07s     Find: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   324.48s Get number of matches for: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   324.48s     Requesting snapshot of accessibility hierarchy for app with pid 7621
+    t =   324.59s     Find: Descendants matching type Any
+    t =   324.59s     Find: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   325.00s Get number of matches for: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   325.00s     Requesting snapshot of accessibility hierarchy for app with pid 7621
+    t =   325.10s     Find: Descendants matching type Any
+    t =   325.10s     Find: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   325.52s Get number of matches for: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   325.52s     Requesting snapshot of accessibility hierarchy for app with pid 7621
+    t =   325.61s     Find: Descendants matching type Any
+    t =   325.61s     Find: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   326.02s Get number of matches for: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   326.03s     Requesting snapshot of accessibility hierarchy for app with pid 7621
+    t =   326.11s     Find: Descendants matching type Any
+    t =   326.11s     Find: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   326.52s Get number of matches for: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+    t =   326.53s     Requesting snapshot of accessibility hierarchy for app with pid 7621
+    t =   326.61s     Find: Descendants matching type Any
+    t =   326.62s     Find: Elements matching predicate 'label ==[c] "Active Aging" OR identifier ==[c] "Active Aging"'
+/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/UITests/IPhoneTest.swift:218: error: -[UITests.IPhoneTest testNewVersion] : failed - The icon isn't on the Home Screen
+    t =   338.13s Tear Down
+    t =   368.15s Checking for crash reports corresponding to unexpected termination of com.apple.mobilesafari
+Test Case '-[UITests.IPhoneTest testNewVersion]' failed (388.159 seconds).
+Test Suite 'IPhoneTest' failed at 2026-12-31 13:04:09.522.
+	 Executed 1 test, with 1 failure (0 unexpected) in 388.159 (388.162) seconds
+Test Suite 'UITests.xctest' failed at 2026-12-31 13:04:09.523.
+	 Executed 1 test, with 1 failure (0 unexpected) in 388.159 (388.164) seconds
+Test Suite 'Selected tests' failed at 2026-12-31 13:04:09.524.
+	 Executed 1 test, with 1 failure (0 unexpected) in 388.159 (388.166) seconds
+2026-12-31 13:07:26.467 xcodebuild[40590:110564] [MT] IDETestOperationsObserverDebug: 666.030 elapsed -- Testing started completed.
+2026-12-31 13:07:26.468 xcodebuild[40590:110564] [MT] IDETestOperationsObserverDebug: 0.001 sec, +0.001 sec -- start
+2026-12-31 13:07:26.468 xcodebuild[40590:110564] [MT] IDETestOperationsObserverDebug: 666.030 sec, +666.029 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Logs/Test/Test-IPhone-2026.12.31_12-56-17-+0800.xcresult
+
+Failing tests:
+	IPhoneTest.testNewVersion()
+
+** TEST EXECUTE FAILED **
+
+Testing started

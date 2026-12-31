@@ -1,0 +1,608 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild build-for-testing -project IPhone.xcodeproj -scheme IPhone -destination id=C64CD6DE-06DF-4E9D-9CE0-084F51672E89 -derivedDataPath build
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'UITests' in project 'IPhone' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 3468248604605f9a5eb1f808fa62d940
+Build description path: /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/XCBuildData/3468248604605f9a5eb1f808fa62d940.xcbuilddata
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/IPhone.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -o /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/IPhone.xcodeproj
+    builtin-create-build-directory /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex
+
+CreateBuildDirectory /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/IPhone.xcodeproj
+    builtin-create-build-directory /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products
+
+CreateBuildDirectory /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/IPhone.xcodeproj
+    builtin-create-build-directory /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/IPhone.xcodeproj
+    builtin-create-build-directory /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+WriteAuxiliaryFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/IPhone-d73d49dfc3f20752b618bef1f0663746-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/IPhone.xcodeproj
+    write-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/IPhone-d73d49dfc3f20752b618bef1f0663746-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/IPhone.xcodeproj
+    builtin-create-build-directory /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator
+
+CreateBuildDirectory /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/IPhone.xcodeproj
+    builtin-create-build-directory /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/empty-UITests.plist (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    write-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/empty-UITests.plist
+
+WriteAuxiliaryFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests.hmap (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    write-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests.hmap
+
+WriteAuxiliaryFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests.DependencyStaticMetadataFileList (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    write-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests.DependencyMetadataFileList (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    write-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-project-headers.hmap (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    write-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-own-target-headers.hmap (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    write-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-generated-files.hmap (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    write-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-all-target-headers.hmap (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    write-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-all-non-framework-target-headers.hmap (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    write-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/ProductTypeInfoPlistAdditions.plist (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    write-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/ProductTypeInfoPlistAdditions.plist
+
+WriteAuxiliaryFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests_const_extract_protocols.json (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    write-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.SwiftFileList (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    write-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.SwiftConstValuesFileList (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    write-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.LinkFileList (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    write-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests-OutputFileMap.json (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    write-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests_const_extract_protocols.json (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    write-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests.SwiftFileList (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    write-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests.SwiftConstValuesFileList (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    write-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests.LinkFileList (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    write-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests-OutputFileMap.json (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    write-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/DerivedSources/Entitlements-Simulated.plist (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    write-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/DerivedSources/Entitlements-Simulated.plist
+
+MkDir /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    /bin/mkdir -p /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest
+
+ProcessProductPackaging "" /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests.xctest-Simulated.xcent (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "FAKETEAMID.dev.pages.active-aging-app.uitests.xctrunner";
+    "keychain-access-groups" =     (
+        "FAKETEAMID.dev.pages.active-aging-app.uitests.xctrunner"
+    );
+}
+    
+    builtin-productPackagingUtility -entitlements -format xml -o /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests.xctest-Simulated.xcent
+
+ProcessProductPackagingDER /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests.xctest-Simulated.xcent /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests.xctest-Simulated.xcent.der (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    /usr/bin/derq query -f xml -i /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests.xctest-Simulated.xcent -o /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests.xctest-Simulated.xcent.der --raw
+
+ProcessInfoPlistFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest/Info.plist /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/empty-UITests.plist (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-infoPlistUtility /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/empty-UITests.plist -producttype com.apple.product-type.bundle.ui-testing -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/ProductTypeInfoPlistAdditions.plist -o /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest/Info.plist
+
+SwiftDriver UITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name UITests -O @/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests.SwiftFileList -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-generated-files.hmap -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-own-target-headers.hmap -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-project-headers.hmap -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests-Swift.h -working-directory /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test -experimental-emit-module-separately -disable-cmo
+
+SwiftDriver UITests normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name UITests -O @/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.SwiftFileList -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-generated-files.hmap -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-own-target-headers.hmap -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-project-headers.hmap -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests-Swift.h -working-directory /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_Builtin_stdbool-80WITX9WH25KDS4FPU3PE4VJ6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_AvailabilityInternal-BXKZIWNQOJ3JFQ7RX3Q1EPCB2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/ptrcheck-9DWN4CG4KUE0MGU261F082HXU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/SwiftShims-7A227OVSNPFNYTFBPIQ4OL15H.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/DeveloperToolsSupport-D3YJWID1B7Z9BJL6QQPNGMRAB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_SwiftConcurrencyShims-E8EMTRGXFY38V0QT6HHM336QH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_Builtin_stdarg-9FNZXKPLRVJ9F2RG7XTLWER3L.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_DarwinFoundation1-A5123F922IW5KC6ZXISBPY6DJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_Builtin_float-9L1Q3EWJ39MKP9X7F60I98BK4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_Builtin_stddef-DPRLHU9JDWKQVV5DJZSDW1Z0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/SwiftShims-HPRF8H4MXWMD9BP5EIH4UN5J.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_Builtin_stdarg-17I3R6PEEUBEENPGIUX2SGZH3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_Builtin_float-8SENQ63O5NTL0OELGGZGV8ATI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_SwiftConcurrencyShims-7PU8EA9WSRD1P2JU72ZIAWOM8.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/ptrauth-2NZ5BACYM5EAPNE74XM1D39XI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_Builtin_stddef-1GIYL2HBI1HQJE09BDFAHSX5X.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/ptrauth-2OFDWYV93C4NUXLJ1EYXGJRZ3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_DarwinFoundation2-8ODO541T21O0QZC406SBSWBSB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/DeveloperToolsSupport-649MGS3F7FFILV4QLU5BN1O8X.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_AvailabilityInternal-D3F1HFUKE5PZGD5WHKB8FBNI8.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_Builtin_stdbool-3LP2MD1XO22SKU710XQ318ZVZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_Builtin_limits-2TKHZRKH4C0WNXW8CO6JLYFXN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/ptrcheck-BWD4JWKJEHL3EXYXTIV651Z1A.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_DarwinFoundation1-EZ2ZHRGYZHXRCXV9VGI62T5IL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_Builtin_limits-1E25NJFPO7VE3O8SIGWY0622V.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_DarwinFoundation2-BX6D54LM4Z28IC6CLU6N1HEZD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/sys_types-8CAGUHY2AJ2QT7HBWOMC5X4RO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_Builtin_tgmath-EFENC6XJ9J9M7W2PLYXZAJHCR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_Builtin_stdint-6AEJ8WCPRJ61HK1DHE4ZQY10.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_DarwinFoundation3-3JTTL3AD76B2UI4KWVKHPM6S2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_Builtin_intrinsics-BOE2SQ1MWQOPP68OKOK7NBZQJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_Builtin_stdatomic-91H25Q0K0OXWFS923FU5B48BE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_Builtin_tgmath-DVTRXIW7YNK6WVX5H1LK2FUYC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/sys_types-9SX4QEGEVZSF6DH6UAS9GJJ4F.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_Builtin_stdint-9V6BL0AH5DD8NKUIOJ5DAEBL5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_Builtin_stdatomic-DHZW2DZI3SW0L7DI5EZI8O6JH.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_DarwinFoundation3-EWZ9WZG2T5ACLMUO7D0A8TN1F.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_Builtin_inttypes-4EYCMJP3UFH4HNS2RM28MGFGD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/Darwin-16BJDG97IA71MU0PQKV2PEPTB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_Builtin_inttypes-9JZ28D4BWJLINA9IAZC3BE7P8.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/_Builtin_intrinsics-2AID7ZDBLFZX5TECPO2539LYH.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/Darwin-GQH19ID20WFY1D4347NCC7CI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/simd-3V8IS42CZKSXITHHVD8X5PQ0I.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/ObjectiveC-4M93XZYI963E8PQGT1MEHGLO5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/MachO-5Q6EXY4KBQLVZAVG8XO73LK8F.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/ObjectiveC-CA2V01S4UW6DFFKQJAZJE8GVF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/os_object-DMLPX6T47YRT9BD0KLVYNQOEX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/MachO-EOC65TAZFQX6X3N5LJS6DDL1O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/os_object-886F52L89HNN0PUIMU9YBQ8SF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/os_workgroup-48A9H4LRXGST6UGHEF6X24TCN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/os_workgroup-85H4O8JAMYLTLLZYLNQRTF6AR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/Dispatch-F2TO8A1O1PG9SSEC5LCO406GH.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/simd-N1FO7UXTGKBAEF2XUN7E5CX0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/Dispatch-2LCO5QC29SOXSO4IY9ID0XRQR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/CoreFoundation-B825QEMPT4GRMLL2K4AOMIJFU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/XPC-BCAOB45BUNLYKI340B9V6MFWD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/XPC-4ZPW3ZHTZZ2PYXHCV4103ADL2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/CoreFoundation-B5T3PBNHJIMSIUFXJMNX0FEXN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/CFNetwork-D4LHGJNGG4WY9BXSL0ZFJ6Q4Y.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/os-7SLGR7E2JGCDUY518A515C9FR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/os-8I6ENDIKDV78O7R35GDB3CKJ5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/Spatial-1WPTY11MLFLJO4MM23XJ6ST7A.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/Security-13RFYNHLFXRCDDRF3NGA8PS5U.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/CoreGraphics-MQIQFJKB9ZCKBUM6NL4NWXER.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/CFNetwork-7Z3QHQLEZK0BREQEQU812TDP4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/Security-4HJ8Q9ATR81DALVB15YJEG9DO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/Foundation-2WAHC5R85WWBXFOR11UOS72ZK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/CoreText-7PJXGNF0IYY5IS9E8W7D3MVFL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/ImageIO-BCO1X51OM7QSJMM5KQP64P084.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/Foundation-B7604ZDDAZY6IU2JUZBQVE8I1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/CoreGraphics-EV0SRVLWG28Z6I1UHSML2OIF5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/Spatial-BTATQE09S70KZ0ENRSBLREIJB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/CoreText-3BG1YI22RX5LYVAL65QJM9C4N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/ImageIO-78X6U0YJU1FWXALNMW6PS6T3K.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/Accessibility-9EVJ0ULWNOHEOH362HJ59SNBI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/UniformTypeIdentifiers-38LQ3M7O4BWTAZTTGY38R9HOO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/FileProvider-2KVL2H2YPRJIR37XQ5Z1TBCZG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/CoreTransferable-1DGA78DWYPKQ9BWAKL06YE91X.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/UIUtilities-BDSIT2G1JXTIAUTCZ4IG68BO6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/Symbols-7WJ47E4QKCS5OVTHXBWBFAIQU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/OpenGLES-79HHZK059Z8MT6SF2K8JC7DRH.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/OSLog-BVP8FNI9O0KVCF19WQ9WR6H3.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/IOSurface-DARMDNTP86SHY17R0AM3XTIKT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/UserNotifications-1DIUSVXLTNTWJSNJ53UERFDQQ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/DataDetection-ENZLYL2RDYB391M0NFF0K2V2D.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/Metal-7NEI2LX3BTJ09WVUKJNPB2GLS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/UniformTypeIdentifiers-3WZWOOVTUU9LNHUGG12CN699Y.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/UserNotifications-LN3BTW9E6IRHPJ6CU6X88VNC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/IOSurface-8DIRP1K0D2IL4DFHH0OQAVPR3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/DataDetection-CB9A02GPRAX3SSU1ML8WDEMLL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/CoreTransferable-CD9NQBJXHWRK5GTXT9CGZ923.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/UIUtilities-1XJ1Q5CXWAM190EHX6108CXBZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/OSLog-E2IVDYZJVE15QCKK99B0L6Z4G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/Metal-9YXVLEGY4R6JODPEMTVW13JNV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/Symbols-6KAVYA6SYR0U261TFUB0N44AP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/Accessibility-BOLD1UKWX5XYNHMYSTGWDEO4O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/FileProvider-867MR74UJCR5EU3M0FPXTDBTO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/OpenGLES-96D80ENGUW9RJFS825RKX89GQ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/CoreVideo-7ISQZ2PM4A5R498KBD8Q9VEDH.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/QuartzCore-7BHU31HFMKJJEBXYK56TOE0GJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/CoreImage-3JIW3PICS336GZ2C4X8I979MV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/CoreVideo-BQYEHZG6DVULXI1VGALJQSC5Z.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/SwiftUICore-AD7C66LAMHXAR2XRL0REFAM6B.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/QuartzCore-7VL6J1KYV43SHTXZVHCMWB347.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/CoreImage-CFA4M76TXH3186AMYUD1W4YP6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/UIKit-AYUNTBE9VNKH26YECNAC54CBS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/SwiftUICore-HM1RX4E1XKYELXCGIAJERCTB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/UIKit-5DP9W89VVZYGBISFSSMUQMEGV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-CXFAEVPEK6BWDNQBD0DSTSV1Y.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-2S8O8MIX2F61XIOGRYCAE6H1Y.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-8NT88QBC5H8J63ZO1AVM454JT.pcm
+
+SwiftExplicitDependencyCompileModuleFromInterface x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-VAMNEJMP0KPK.swiftmodule
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-NLJP0HL1OL4DNZXEA2FUAVIW.pcm
+
+SwiftExplicitDependencyCompileModuleFromInterface arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-ZWO4O9CL83OJ.swiftmodule
+
+SwiftExplicitDependencyCompileModuleFromInterface x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-1QLFT7TZB8Q9R.swiftmodule
+
+SwiftExplicitDependencyCompileModuleFromInterface arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-2JWY8T5A57HXQ.swiftmodule
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ UITests (in target 'UITests' from project 'IPhone')
+SwiftCompile normal x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/UITests/IPhoneTest.swift (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    
+
+SwiftCompile normal x86_64 Compiling\ IPhoneTest.swift /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/UITests/IPhoneTest.swift (in target 'UITests' from project 'IPhone')
+SwiftCompile normal x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/UITests/IPhoneTest.swift (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ UITests (in target 'UITests' from project 'IPhone')
+
+SwiftCompile normal arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/UITests/IPhoneTest.swift (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    
+
+SwiftCompile normal arm64 Compiling\ IPhoneTest.swift /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/UITests/IPhoneTest.swift (in target 'UITests' from project 'IPhone')
+SwiftCompile normal arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/UITests/IPhoneTest.swift (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for UITests (in target 'UITests' from project 'IPhone')
+
+SwiftDriver\ Compilation\ Requirements UITests normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name UITests -O @/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.SwiftFileList -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-generated-files.hmap -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-own-target-headers.hmap -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-project-headers.hmap -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests-Swift.h -working-directory /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test -experimental-emit-module-separately -disable-cmo
+
+Copy /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.swiftmodule (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.swiftmodule /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests.swiftmodule/x86_64-apple-ios-simulator.swiftdoc /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.swiftdoc (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.swiftdoc /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests.swiftmodule/x86_64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests.swiftmodule/x86_64-apple-ios-simulator.abi.json /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.abi.json (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.abi.json /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.swiftsourceinfo (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.swiftsourceinfo /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for UITests (in target 'UITests' from project 'IPhone')
+
+SwiftDriver\ Compilation\ Requirements UITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name UITests -O @/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests.SwiftFileList -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-generated-files.hmap -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-own-target-headers.hmap -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-project-headers.hmap -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests-Swift.h -working-directory /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test -experimental-emit-module-separately -disable-cmo
+
+SwiftMergeGeneratedHeaders /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/DerivedSources/UITests-Swift.h /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests-Swift.h /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests-Swift.h (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests-Swift.h -arch x86_64 /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests-Swift.h -o /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/DerivedSources/UITests-Swift.h
+
+Copy /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests.swiftmodule (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests.swiftmodule /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests.swiftdoc (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests.swiftdoc /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests.abi.json (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests.abi.json /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests.swiftsourceinfo (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests.swiftsourceinfo /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling IPhoneTest.swift (in target 'UITests' from project 'IPhone')
+
+SwiftDriver\ Compilation UITests normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name UITests -O @/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.SwiftFileList -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-generated-files.hmap -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-own-target-headers.hmap -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-project-headers.hmap -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests-Swift.h -working-directory /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/Binary/UITests normal x86_64 (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios17.0-simulator -bundle -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -Os -L/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator -L/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -filelist /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests_lto.o -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.swiftmodule @/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests-linker-args.resp -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests.xctest-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests.xctest-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/Binary/UITests
+
+SwiftDriverJobDiscovery normal arm64 Compiling IPhoneTest.swift (in target 'UITests' from project 'IPhone')
+
+SwiftDriver\ Compilation UITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name UITests -O @/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests.SwiftFileList -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-generated-files.hmap -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-own-target-headers.hmap -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests-project-headers.hmap -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests-Swift.h -working-directory /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/Binary/UITests normal arm64 (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -bundle -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -Os -L/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator -L/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -filelist /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests_lto.o -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests.swiftmodule @/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests-linker-args.resp -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests.xctest-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests.xctest-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/Binary/UITests
+
+CreateUniversalBinary /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest/UITests normal arm64\ x86_64 (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/Binary/UITests /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/Binary/UITests -output /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest/UITests
+
+GenerateDSYMFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest.dSYM /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest/UITests (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest/UITests -o /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest.dSYM
+
+ExtractAppIntentsMetadata (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/5f4a441a6d0a11f2e9b28c67384263afe92320f7/Metal.xctoolchain --module-name UITests --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 17.0 --bundle-identifier dev.pages.active-aging-app.uitests --output /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest --target-triple arm64-apple-ios17.0-simulator --target-triple x86_64-apple-ios17.0-simulator --binary-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest/UITests --dependency-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests_dependency_info.dat --dependency-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests_dependency_info.dat --stringsdata-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --stringsdata-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests.SwiftFileList --source-file-list /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.SwiftFileList --metadata-file-list /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/arm64/UITests.SwiftConstValuesFileList --swift-const-vals-list /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/Objects-normal/x86_64/UITests.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-31 12:42:37.310 appintentsmetadataprocessor[14128:47964] Starting appintentsmetadataprocessor export
+2026-12-31 12:42:37.362 appintentsmetadataprocessor[14128:47964] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest/UITests --scan-folder /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest/Frameworks --scan-folder /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest/PlugIns --scan-folder /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest/SystemExtensions --scan-folder /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest/Extensions --platform iphonesimulator --toolchain /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/5f4a441a6d0a11f2e9b28c67384263afe92320f7/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+AppIntentsSSUTraining (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest/Info.plist --temp-dir-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/ssu --bundle-id dev.pages.active-aging-app.uitests --product-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest --extracted-metadata-path /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest/Metadata.appintents --metadata-file-list /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Intermediates.noindex/IPhone.build/Debug-iphonesimulator/UITests.build/UITests.DependencyMetadataFileList --source-file /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest/Info.plist --archive-ssu-assets
+2026-12-31 12:42:37.469 appintentsnltrainingprocessor[14129:47967] Parsing options for appintentsnltrainingprocessor
+2026-12-31 12:42:37.471 appintentsnltrainingprocessor[14129:47967] Starting AppIntents SSU YAML Generation
+2026-12-31 12:42:37.484 appintentsnltrainingprocessor[14129:47967] No AppShortcuts found - Skipping.
+
+MkDir /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    /bin/mkdir -p /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app
+
+CopyPlistFile /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/Info.plist /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-copyPlist --validate --convert xml1 --macro-expansion WRAPPEDPRODUCTNAME UITests-Runner --macro-expansion WRAPPEDPRODUCTBUNDLEIDENTIFIER dev.pages.active-aging-app.uitests.xctrunner --macro-expansion TESTPRODUCTNAME UITests --macro-expansion TESTPRODUCTBUNDLEIDENTIFIER dev.pages.active-aging-app.uitests --copy-value UIDeviceFamily /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest/Info.plist --outdir /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app -- /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist
+
+CopyAndPreserveArchs /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/UITests-Runner (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/XCTRunner -output /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/UITests-Runner -extract arm64 -extract x86_64
+
+Copy /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PkgInfo /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app
+
+Copy /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/Frameworks/libXCTestSwiftSupport.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/Frameworks
+warning: not stripping binary because it is signed: /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib (in target 'UITests' from project 'IPhone')
+
+Copy /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/Frameworks/XCUnit.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/Frameworks
+warning: not stripping binary because it is signed: /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework/XCUnit (in target 'UITests' from project 'IPhone')
+
+Copy /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/Frameworks/XCUIAutomation.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/Frameworks
+warning: not stripping binary because it is signed: /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework/XCUIAutomation (in target 'UITests' from project 'IPhone')
+
+Copy /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/Frameworks/XCTestSupport.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/Frameworks
+warning: not stripping binary because it is signed: /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework/XCTestSupport (in target 'UITests' from project 'IPhone')
+
+Copy /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/Frameworks/XCTestCore.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/Frameworks
+warning: not stripping binary because it is signed: /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework/XCTestCore (in target 'UITests' from project 'IPhone')
+
+Copy /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/Frameworks/XCTest.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/Frameworks
+warning: not stripping binary because it is signed: /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework/XCTest (in target 'UITests' from project 'IPhone')
+
+Copy /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/Frameworks/XCTAutomationSupport.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/Frameworks
+warning: not stripping binary because it is signed: /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework/XCTAutomationSupport (in target 'UITests' from project 'IPhone')
+
+Copy /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/Frameworks/Testing.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/Frameworks
+warning: not stripping binary because it is signed: /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework/Testing (in target 'UITests' from project 'IPhone')
+
+CodeSign /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest
+
+CodeSign /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app
+/Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app: replacing existing signature
+
+RegisterExecutionPolicyException /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    builtin-RegisterExecutionPolicyException /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest
+
+Touch /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest (in target 'UITests' from project 'IPhone')
+    cd /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test
+    /usr/bin/touch -c /Users/runner/work/active-aging-iphone-test/active-aging-iphone-test/build/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest
+
+warning: Traditional headermap style is no longer supported; please migrate to using separate headermaps and set 'ALWAYS_SEARCH_USER_PATHS' to NO. (in target 'UITests' from project 'IPhone')
+** TEST BUILD SUCCEEDED **
+

@@ -1,0 +1,4 @@
+Xcode 26.6
+Build version 17F113
+x86_64
+iPhone 17, iOS 26.5

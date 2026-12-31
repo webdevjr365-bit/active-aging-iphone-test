@@ -1,0 +1,12 @@
+04:35:01 starting the iPhone
+04:42:47 the test is built
+04:48:24 settled, load { 89.98 201.10 181.93 }
+04:48:28 picture 00-started
+04:48:31 asked Safari for the site
+04:49:28 picture 00-safari-10
+04:51:49 picture 00-safari-20
+04:52:14 picture 00-safari-40
+04:52:45 picture 00-safari-60
+04:55:48 settled, load { 50.83 139.40 165.29 }
+04:55:48 test, try 1
+05:07:51 xcodebuild ended with 65

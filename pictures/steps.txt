@@ -1,0 +1,24 @@
+   4.3 s  the site has 17c9a2d
+  46.2 s  picture 01-safari
+  48.9 s  NOT FOUND: Continue or Not Now
+  50.5 s  asked for the site
+  58.0 s  picture 02-opening
+  58.5 s  the welcome page is up
+  61.8 s  picture 03-welcome
+  62.5 s  tap Enable accessibility
+  67.6 s  picture 04-welcome-words
+  68.4 s  tap More
+  77.6 s  picture 05-dots-menu
+  78.3 s  tap Share
+ 113.6 s  NOT FOUND: the share sheet
+ 125.1 s  picture 06-share
+ 127.5 s  Add to Home Screen is behind View More
+ 128.3 s  tap View More
+ 148.7 s  picture 07-share-more
+ 150.3 s  tap Add to home screen
+ 213.1 s  NOT FOUND: Open as Web App
+ 225.4 s  picture 08-add
+ 227.0 s  tap Add
+ 297.5 s  picture 09-added
+ 307.2 s  picture 10-home-screen
+ 321.8 s  picture 11-home-screen-2
