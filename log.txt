@@ -1,0 +1,81 @@
+Unable to find image 'postgres:17' locally
+17: Pulling from library/postgres
+2189c7097eed: Pulling fs layer
+1782b809e72d: Pulling fs layer
+b9658c7bf477: Pulling fs layer
+a7fa6ac99ccd: Pulling fs layer
+95e67d9a68c4: Pulling fs layer
+216fad743633: Pulling fs layer
+0f1f6d062cef: Pulling fs layer
+c70626a1460f: Pulling fs layer
+090254e1d214: Pulling fs layer
+7d197462993f: Pulling fs layer
+3383318ae9c4: Pulling fs layer
+1e12a0b73871: Pulling fs layer
+94de3baf1e1d: Pulling fs layer
+1782b809e72d: Download complete
+a7fa6ac99ccd: Download complete
+216fad743633: Download complete
+7d197462993f: Download complete
+1e12a0b73871: Download complete
+94de3baf1e1d: Download complete
+2189c7097eed: Download complete
+0f1f6d062cef: Download complete
+c70626a1460f: Download complete
+3383318ae9c4: Download complete
+090254e1d214: Download complete
+95e67d9a68c4: Download complete
+0b6832846e5f: Download complete
+53f7c8696829: Download complete
+b9658c7bf477: Download complete
+95e67d9a68c4: Pull complete
+7d197462993f: Pull complete
+94de3baf1e1d: Pull complete
+3383318ae9c4: Pull complete
+1782b809e72d: Pull complete
+a7fa6ac99ccd: Pull complete
+1e12a0b73871: Pull complete
+0f1f6d062cef: Pull complete
+216fad743633: Pull complete
+c70626a1460f: Pull complete
+090254e1d214: Pull complete
+b9658c7bf477: Pull complete
+2189c7097eed: Pull complete
+Digest: sha256:00bac32e99d4924150fa2a55aa5ae7ef0cea493b04f9484af55219ca20152a57
+Status: Downloaded newer image for postgres:17
+ok    the made-up database
+backup: the live database is Postgres 17
+backup: copied
+backup: locked
+backup: opened again and whole: 4080 things, 105088 bytes, kept 30 days
+ok    make, 5 s
+ok    only the locked file is left
+made/active-aging-2026-12-31.dump.gpg: PGP symmetric key encrypted data - AES with 256-bit key salted & iterated - SHA512 .
+ok    nothing readable in it
+ok    opens with the words
+ok    nobody signed in is in it
+FAIL  the people are in it
+ok    the rules are in it
+ok    wrong words
+backup: told Admin
+ok    tell yes
+backup: told Admin
+ok    tell no
+ok    what Admin was told
+      psql: error: connection to server at "live" (172.18.0.2), port 5432 failed: FATAL:  password authentication failed for user "app.owner"
+      backup: can't reach the live database
+ok    a wrong password stops it
+      backup: BACKUP_LOCK needs 12 letters or more
+ok    a short lock stops it
+      backup: the secret BACKUP_DATABASE is missing
+ok    no address stops it
+      backup: BACKUP_DATABASE is the Transaction pooler: use Session pooler
+ok    the other pooler stops it
+      backup: the live database is Postgres 17
+      pg_dump: error: query failed: ERROR:  permission denied for table profiles
+      pg_dump: detail: Query was: LOCK TABLE auth.users, auth.sessions, auth.refresh_tokens, auth.mfa_amr_claims, auth.audit_log_entries, auth.flow_state, auth.one_time_tokens, public.profiles, public.foods
+      backup: the copy couldn't be made
+ok    a copy with people left out stops it
+ok    the box is gone
+days: days=30
+failure days=30
