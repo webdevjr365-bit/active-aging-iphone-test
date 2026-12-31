@@ -1,0 +1,38 @@
+name: Backup test
+on:
+  push:
+    branches: [backup-test]
+permissions:
+  contents: write
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Try it
+        id: make
+        run: |
+          mkdir -p out
+          bash test.sh 2>&1 | tee out/log.txt; exit ${PIPESTATUS[0]}
+      - name: Keep it a day
+        uses: actions/upload-artifact@v7
+        with:
+          name: backup
+          path: made/*.gpg
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 1
+      - name: Say how it went
+        if: always()
+        env:
+          TOKEN: ${{ github.token }}
+          HOW: ${{ job.status }} days=${{ steps.make.outputs.days }}
+        run: |
+          echo "$HOW" >> out/log.txt
+          cd out && git init -q -b results-backup
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "Results of run $GITHUB_RUN_NUMBER"
+          git push -q --force "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY.git" results-backup
